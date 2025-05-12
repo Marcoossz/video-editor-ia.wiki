@@ -1,0 +1,1 @@
+> Diagrama de Negócios - Editor de vídeos implementado com IA
