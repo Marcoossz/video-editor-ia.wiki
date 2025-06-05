@@ -1,8 +1,8 @@
-# Documentação Simplificada: Diagrama de Atividades Básico - Editor de Vídeos com IA
+# Documentação: Diagrama de Atividades - Editor de Vídeos com IA
 
 ## Introdução
 
-Este documento descreve de forma simplificada o Diagrama de Atividades UML 2 básico, que ilustra o fluxo essencial de trabalho de um estudante ao usar o Editor de Vídeos com IA. O foco é apresentar as etapas principais do processo de edição de vídeo, desde o início até a finalização, de maneira clara e objetiva.
+Este documento descreve o Diagrama de Atividades UML 2, que ilustra o fluxo essencial de trabalho de um estudante ao usar o Editor de Vídeos com IA. O foco é apresentar as etapas principais do processo de edição de vídeo, desde o início até a finalização, de maneira clara e objetiva.
 
 ## Visão Geral do Fluxo
 
