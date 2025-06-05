@@ -1,4 +1,4 @@
-# Documentação dos Diagramas UML - Editor de Vídeo com IA Acadêmico
+# Documentação doo Diagrama de Negócios - Editor de Vídeo com IA Acadêmico
 
 ## Introdução
 Este documento fornece uma descrição detalhada do **Diagrama de Casos de Uso** referente ao sistema **Editor de Vídeos com IA**, conforme visualizado na imagem anexada (`diagramanegocio.drawio.png`).  
@@ -73,6 +73,8 @@ Ele estabelece que os **alunos podem**:
 - **Gerenciar seus projetos de vídeo**
 - **Utilizar ferramentas de IA na edição**
 - **Administrar aspectos acadêmicos** dentro da mesma plataforma  
+
+
 
 
 
