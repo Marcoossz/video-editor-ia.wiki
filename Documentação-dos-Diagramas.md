@@ -1,14 +1,30 @@
 # Documentação dos Diagramas UML - Editor de Vídeo com IA Acadêmico
 
-Esta documentação detalha os diagramas UML de Negócios e de Atividades planejados para o sistema Editor de Vídeo com IA Acadêmico, em conformidade com os padrões UML 2 e os requisitos funcionais e não funcionais previamente levantados.
+Esta documentação detalha o diagrama de **Caso de Uso** do sistema **Editor de Vídeo com IA Acadêmico**, seguindo os padrões **UML 2** e os requisitos funcionais levantados.
+
+---
 
 ## 1. Diagrama de Caso de Uso de Negócios (Visão Geral)
 
-Este diagrama oferece uma perspectiva de alto nível sobre as funcionalidades centrais do sistema e como os principais usuários interagem com ele. O sistema, representado como o limite do diagrama, encapsula todas as funcionalidades do editor de vídeo. Os atores primários identificados são o **Aluno** e o **Professor**, representando os dois perfis de usuário fundamentais no contexto acadêmico para o qual a ferramenta se destina.
+O diagrama representa as interações fundamentais dos usuários com o sistema de edição de vídeo baseado em **IA**, destacando os principais casos de uso.
 
-O ator **Aluno** interage primariamente com o sistema para **Gerenciar Projetos de Vídeo**, o que engloba a criação de novos projetos, a edição de vídeos existentes utilizando as ferramentas padrão e a exportação do resultado final. Além disso, o Aluno pode **Utilizar Ferramentas de IA**, como a transcrição automática de áudio para legendas ou a sugestão de cortes inteligentes, para aprimorar seus projetos. No contexto das atividades acadêmicas, o Aluno utiliza o sistema para **Gerenciar Atividades Acadêmicas**, especificamente submetendo vídeos para tarefas designadas pelos professores. Por fim, tanto Aluno quanto Professor interagem com o caso de uso **Gerenciar Conta de Usuário** para realizar operações básicas como login, logout e atualização de perfil.
+### **Atores e Interações**
+Os atores primários identificados são **Aluno1** e **Aluno2**, ambos interagindo com os principais casos de uso do sistema:
 
-O ator **Professor**, por sua vez, também interage com **Gerenciar Projetos de Vídeo**, mas frequentemente com o propósito de criar material didático. Assim como o Aluno, o Professor pode **Utilizar Ferramentas de IA**. Uma interação crucial e distinta do Professor ocorre no caso de uso **Gerenciar Atividades Acadêmicas**, onde ele cria tarefas, revisa os vídeos submetidos pelos alunos, fornece feedback e atribui avaliações. A interação com **Gerenciar Conta de Usuário** é similar à do Aluno.
+- **Gerenciar Projetos de Vídeo**  
+  Permite criar novos projetos, editar vídeos com ferramentas padrão e exportar o resultado final.
 
-Este diagrama estabelece o escopo funcional principal do sistema, destacando as interações chave e o valor que o editor de vídeo com IA proporciona a cada tipo de usuário dentro do ambiente educacional.
+- **Utilizar Ferramentas de IA**  
+  Inclui funcionalidades como **transcrição automática**, **cortes inteligentes** e **sugestões de edição** para aprimoramento dos vídeos.
+
+- **Gerenciar Atividades Acadêmicas**  
+  Relaciona-se à submissão de vídeos para tarefas acadêmicas e outras interações dentro do contexto educacional.
+
+O sistema é representado no diagrama por um **retângulo**, encapsulando esses casos de uso e indicando que os alunos têm acesso integral às funcionalidades oferecidas.
+
+### **Diferenciais do Diagrama**
+Diferentemente da versão anterior, este diagrama **não apresenta o ator Professor**, focando exclusivamente na interação dos **Alunos** com as funcionalidades do sistema. Além disso, **não há um caso de uso separado para gerenciamento de contas**, indicando que essa função pode estar integrada a outro fluxo ou ser um requisito implícito.
+
+Este documento define a estrutura essencial do sistema, evidenciando as principais funcionalidades e como os usuários interagem com elas dentro do contexto acadêmico.
+
 
