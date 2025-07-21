@@ -1,1 +1,1 @@
-> Diagrama de CLasses - Editor de vídeos implementado com IA
+> Diagrama de Classes - Editor de vídeos implementado com IA
