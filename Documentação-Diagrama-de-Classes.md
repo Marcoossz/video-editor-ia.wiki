@@ -1,4 +1,4 @@
-# 📽️ Documentação do Diagrama de Classes Simplificado - Editor de Vídeos com IA
+# 📽️ Documentação do Diagrama de Classes - Editor de Vídeos com IA
 
 ## 1. Visão Geral do Diagrama de Classes
 O diagrama representa a estrutura estática do sistema, mostrando:
